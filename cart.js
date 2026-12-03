@@ -473,6 +473,11 @@ window.db = {
             "練習長棍 (輕量版)-15cm": { price: 1200, ship: 'long', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-staff-15C.jpg" }
         },
         specs: {
+            "配色方式": { 
+                "同一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aaaa.jpg" },
+                "一邊一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aabb.jpg" }, 
+                "一半一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-abba.jpg" }, 
+            },
             "上半部配色": { 
                 "黑":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-black.jpg" },
                 "白":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-white.jpg" }, 
@@ -544,6 +549,11 @@ window.db = {
             "練習長棍 (接觸版)-15cm": { price: 1500, ship: 'long', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-staff-15T.jpg" }
         },
         specs: {
+            "配色方式": { 
+                "同一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aaaa.jpg" },
+                "一邊一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aabb.jpg" }, 
+                "一半一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-abba.jpg" }, 
+            },
             "上半部配色": { 
                 "黑":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-black.jpg" },
                 "白":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-white.jpg" }, 
@@ -597,6 +607,11 @@ window.db = {
         `,
         sub: { "練習短棍": { price: 600, ship: 'medium', img: "" } },
         specs: {
+            "配色方式": { 
+                "同一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aaaa.jpg" },
+                "一邊一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aabb.jpg" }, 
+                "一半一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-abba.jpg" }, 
+            },
             "上半部配色": { 
                 "黑":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-black.jpg" },
                 "白":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-white.jpg" }, 
@@ -648,6 +663,11 @@ window.db = {
         `,
         sub: { "練習Poi-接觸版 (90mm)": { price: 950, ship: 'small', img: "" } },
         specs: {
+            "配色方式": { 
+                "同一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aaaa.jpg" },
+                "一邊一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aabb.jpg" }, 
+                "一半一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-abba.jpg" }, 
+            },
             "上半部配色": { 
                 "黑":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-black.jpg" },
                 "白":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-white.jpg" }, 
