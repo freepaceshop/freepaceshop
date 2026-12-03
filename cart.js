@@ -428,7 +428,7 @@ window.db = {
 
     // ✨ 練習道具
     prac_staff_std: {
-        title: "練習長棍 (輕量版)", cat: "prac",
+        title: "練習長棍 (標準版)", cat: "prac",
         images: [
             "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/dayprop-staff-contact-10C.jpg",
             "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/dayprop-staff-contact-15C.jpg"
@@ -469,8 +469,8 @@ window.db = {
             </div>
         `,
         sub: {
-            "練習長棍 (輕量版)-10cm": { price: 1000, ship: 'long', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-staff-10C.jpg" },
-            "練習長棍 (輕量版)-15cm": { price: 1200, ship: 'long', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-staff-15C.jpg" }
+            "練習長棍 (標準版)-10cm": { price: 1000, ship: 'long', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-staff-10C.jpg" },
+            "練習長棍 (標準版)-15cm": { price: 1200, ship: 'long', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-staff-15C.jpg" }
         },
         specs: {
             "配色方式": { 
