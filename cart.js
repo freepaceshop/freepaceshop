@@ -664,9 +664,8 @@ window.db = {
         sub: { "練習Poi-接觸版 (90mm)": { price: 950, ship: 'small', img: "" } },
         specs: {
             "配色方式": { 
-                "上下同色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aaaa.jpg" },
-                "一邊一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aabb.jpg" }, 
-                "一半一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-abba.jpg" }, 
+                "上下同色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aa.jpg" },
+                "一半一色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-ab.jpg" }, 
             },
             "上半部配色": { 
                 "黑":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-black.jpg" },
