@@ -221,23 +221,24 @@ if(data) {
                 btn.setAttribute('data-plus', val.plus||0); btn.setAttribute('data-mult', val.mult||1); btn.setAttribute('data-specname', specName); btn.setAttribute('data-optname', opt);
                 if(val.ship_override) btn.setAttribute('data-shipoverride', val.ship_override);
                 
-                // 🔥 修復此處的 btn.onclick 邏輯與閉合
                 btn.onclick = function() { 
                     specGrid.querySelectorAll('.spec-btn').forEach(b => b.classList.remove('active')); 
                     this.classList.add('active');
                     
-                    // 觸發防呆檢查
+                    // 觸發配色連動與防呆檢查
                     updateColorDependencies();
                     // 更新價格
                     updateLivePrice();
                 };
-                // 這兩行必須在 onclick 外面
                 specGrid.appendChild(btn); 
                 isOptFirst = false;
             }
             specGroup.appendChild(specGrid); container.appendChild(specGroup); specIndex++;
         }
     }
+
+    // 💡 頁面剛載入時也執行一次檢查（確保預設選中「上下同色」時，下半部顏色立刻鎖定）
+    updateColorDependencies();
     updateLivePrice();
 }
 
@@ -254,18 +255,41 @@ function updateLivePrice() {
 }
 
 function updateColorDependencies() {
-    // 1. 取得目前選中的「上半部配色」按鈕
-    const topActive = document.querySelector('.field-group .spec-btn.active[data-specname="上半部配色"]');
-    if (!topActive) return;
-    const selectedTopColor = topActive.getAttribute('data-optname');
+    // 1. 取得目前選中的「配色方式」與「上半部配色」
+    const modeActive = document.querySelector('.field-group .spec-btn.active[data-specname="配色方式"]');
+    const selectedMode = modeActive ? modeActive.getAttribute('data-optname') : "";
 
-    // 2. 遍歷「下半部配色」的所有按鈕
+    const topActive = document.querySelector('.field-group .spec-btn.active[data-specname="上半部配色"]');
+    const selectedTopColor = topActive ? topActive.getAttribute('data-optname') : "";
+
+    // 2. 取得「下半部配色」的所有按鈕
     const bottomButtons = document.querySelectorAll('.field-group .spec-btn[data-specname="下半部配色"]');
+    if (bottomButtons.length === 0) return;
+
+    // 規則 A：當「配色方式」選擇「上下同色」時，下半部配色強制鎖定在「跟上半部一樣」
+    if (selectedMode === "上下同色") {
+        bottomButtons.forEach(btn => {
+            const colorVal = btn.getAttribute('data-optname');
+            if (colorVal === "跟上半部一樣") {
+                btn.classList.remove('disabled');
+                btn.style.pointerEvents = 'auto';
+                btn.style.opacity = '1';
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+                btn.classList.add('disabled');
+                btn.style.pointerEvents = 'none';
+                btn.style.opacity = '0.3';
+            }
+        });
+        return;
+    }
+
+    // 規則 B：當選擇「一邊一色」或「一半一色」時，恢復可選，但仍禁用與上半部相同的顏色
     bottomButtons.forEach(btn => {
         const colorVal = btn.getAttribute('data-optname');
         
-        // 當該顏色與上半部相同，且不是「跟上半部一樣」時禁用
-        if (colorVal === selectedTopColor && colorVal !== "跟上半部一樣") {
+        if (selectedTopColor && colorVal === selectedTopColor && colorVal !== "跟上半部一樣") {
             btn.classList.add('disabled');
             btn.style.pointerEvents = 'none';
             btn.style.opacity = '0.3';
@@ -274,7 +298,7 @@ function updateColorDependencies() {
             if (btn.classList.contains('active')) {
                 btn.classList.remove('active');
                 const defaultBtn = document.querySelector('.field-group .spec-btn[data-specname="下半部配色"][data-optname="跟上半部一樣"]');
-                if (defaultBtn) defaultBtn.click();
+                if (defaultBtn) defaultBtn.classList.add('active');
             }
         } else {
             btn.classList.remove('disabled');
