@@ -126,7 +126,7 @@ window.db = {
         },
         specs: {
             "火頭加大": { "不需加大": { plus: 0, img: "" }, "加厚一層": { plus: 200, img: "" }, "減少一層": { plus: -200, img: "" } },
-            "棍身種類": { "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
+            "棍身種類": { "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "握把規格": { "標準款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-normal.jpg" }, "加厚款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-thick.jpg" } },
             "總長度": { "80cm":{plus:0}, "85cm":{plus:0}, "90cm":{plus:0}, "95cm":{plus:0}, "100cm":{plus:0} },
             "組合數量": { "1支組": { mult: 1, img: "" }, "2支組": { mult: 1.96, img: "" }, "3支組": { mult: 2.88, img: "" } }
@@ -163,7 +163,7 @@ window.db = {
         },
         specs: {
             "火頭加大": { "不需加大": { plus: 0, img: "" }, "加長1cm": { plus: 200, img: "" }, "減少1cm": { plus: -200, img: "" } },
-            "棍身種類": { "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
+            "棍身種類": { "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "握把規格": { "標準款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-normal.jpg" }, "加厚款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-thick.jpg" } },
             "總長度": { "80cm":{plus:0}, "85cm":{plus:0}, "90cm":{plus:0}, "95cm":{plus:0}, "100cm":{plus:0} },
             "組合數量": { "1支組": { mult: 1, img: "" }, "2支組": { mult: 1.96, img: "" }, "3支組": { mult: 2.88, img: "" } }
@@ -201,8 +201,8 @@ window.db = {
         },
         specs: {
             "火頭加大": { "不需加大": { plus: 0, img: "" }, "加厚一層/加長1cm": { plus: 200, img: "" }, "減少一層/減少1cm": { plus: -200, img: "" } },
+            "棍身種類": { "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "握把規格": { "標準款": { plus: 0, img: "" }, "加厚款": { plus: 0, img: "" } },
-            "棍身種類": { "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "控制繩規格": { "短繩-繩圈": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-leviwand-shortring.jpg" }, "短繩-握把": { plus: 200, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-leviwand-shortknob.jpg" },"長繩": { plus: 100, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-leviwand-long.jpg" } },
             "總長度": { "80cm":{plus:0}, "85cm":{plus:0}, "90cm":{plus:0}, "95cm":{plus:0}, "100cm":{plus:0} }
         }
@@ -633,7 +633,7 @@ window.db = {
                 "黃":{plus:50, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-yellow.jpg" }
             },
             "火頭加重": { "不需加重": { plus: 0, img: "" }, "加重（單邊最多+20g）": { plus: 100, img: "" } },
-            "棍身種類": { "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
+            "棍身種類": { "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "握把規格": { "標準款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-normal.jpg" }, "加厚款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-thick.jpg" }, "全熱縮套": { plus: 50, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-short-color.jpg" } },
             "總長度": { "80cm":{plus:0}, "85cm":{plus:0}, "90cm":{plus:0}, "95cm":{plus:0}, "100cm":{plus:0} },
             "組合數量": { "1支組": { mult: 1, img: "" }, "2支組": { mult: 1.96, img: "" }, "3支組": { mult: 2.88, img: "" } }
