@@ -113,10 +113,20 @@ window.db = {
             <div>
                 <strong style="color: #111; display: block; margin-bottom: 10px; font-size: 0.95rem;">📐 預設規格</strong>
                 <ul style="list-style: none; padding-left: 0; margin: 0; line-height: 1.7; color: #444;">
-                    <li style="margin-bottom: 4px;">◆ <b>棍身：</b>15mm * 13mm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>棍身：</b>13mm * 11mm / 15mm * 13mm</li>
                     <li style="margin-bottom: 4px;">◆ <b>火頭：</b>圓柱（5cm：5層／10cm：4層）</li>
                     <li style="margin-bottom: 4px;">◆ <b>握把布：</b>一般標準防滑款 ※加厚+12g</li>
-                    <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm]約210g(火頭5cm)、255g(火頭10cm)</li>
+                    <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm,寬棍身]約210g(火頭5cm)、255g(火頭10cm)</li>
+                </ul>
+            </div>
+            <hr style="border: 0; border-top: 1px dashed var(--border-color); margin: 15px 0;">
+            <div>
+                <strong style="color: #111; display: block; margin-bottom: 10px; font-size: 0.95rem;">⛓️ 組合棍規格</strong>
+                <ul style="list-style: none; padding-left: 0; margin: 0; line-height: 1.7; color: #444;">
+                    <li style="margin-bottom: 4px;">◆ <b>端頭：</b>13mm * 11mm , 25cm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>中段：</b>15mm * 13mm , 40~60cm（總長度80~100cm）</li>
+                    <li style="margin-bottom: 4px;">◆ <b>實際握把長度：</b>40~60cm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm]約225g(火頭5cm)</li>
                 </ul>
             </div>
         `,
@@ -150,13 +160,23 @@ window.db = {
             <div>
                 <strong style="color: #111; display: block; margin-bottom: 10px; font-size: 0.95rem;">📐 預設規格</strong>
                 <ul style="list-style: none; padding-left: 0; margin: 0; line-height: 1.7; color: #444;">
-                    <li style="margin-bottom: 4px;">◆ <b>棍身：</b>15mm * 13mm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>棍身：</b>13mm * 11mm / 15mm * 13mm</li>
                     <li style="margin-bottom: 4px;">◆ <b>火頭：</b>Twista編織（標準款：2cm火布,長6cm／細款：1.3cm火布,長7cm）</li>
                     <li style="margin-bottom: 4px;">◆ <b>握把布：</b>一般標準防滑款 ※加厚+12g</li>
-                    <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm]約250g(標準)、215g(細)</li>
+                    <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm,寬棍身]約250g(標準)、215g(細)</li>
                 </ul>
             </div>
-        `,
+            <hr style="border: 0; border-top: 1px dashed var(--border-color); margin: 15px 0;">
+            <div>
+                <strong style="color: #111; display: block; margin-bottom: 10px; font-size: 0.95rem;">⛓️ 組合棍規格</strong>
+                <ul style="list-style: none; padding-left: 0; margin: 0; line-height: 1.7; color: #444;">
+                    <li style="margin-bottom: 4px;">◆ <b>端頭：</b>13mm * 11mm , 25cm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>中段：</b>15mm * 13mm , 40~60cm（總長度80~100cm）</li>
+                    <li style="margin-bottom: 4px;">◆ <b>實際握把長度：</b>40~60cm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm]約265g(標準火頭)</li>
+                </ul>
+            </div>
+            `,
         sub: {
             "火短棍-6cm標準Twista": { price: 1100, ship: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-staff-short-twistanormal6.jpg" },
             "火短棍-7cm細Twista": { price: 1000, ship: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-staff-short-twistathin7.jpg" }
@@ -194,7 +214,17 @@ window.db = {
                     <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm]約210g(5cm圓柱)、250g(6cm標準Twista)</li>
                 </ul>
             </div>
-        `,
+            <hr style="border: 0; border-top: 1px dashed var(--border-color); margin: 15px 0;">
+            <div>
+                <strong style="color: #111; display: block; margin-bottom: 10px; font-size: 0.95rem;">⛓️ 組合棍規格</strong>
+                <ul style="list-style: none; padding-left: 0; margin: 0; line-height: 1.7; color: #444;">
+                    <li style="margin-bottom: 4px;">◆ <b>端頭：</b>13mm * 11mm , 25cm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>中段：</b>15mm * 13mm , 40~60cm（總長度80~100cm）</li>
+                    <li style="margin-bottom: 4px;">◆ <b>實際握把長度：</b>40~60cm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>總重量：</b>[總長90cm]約225g(5cm圓柱)</li>
+                </ul>
+            </div>
+            `,
         sub: {
             "火漂浮棍-5cm圓柱": { price: 1000, ship: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-staff-short-roll5.jpg" },
             "火漂浮棍-6cm標準Twista": { price: 1150, ship: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-staff-short-twistanormal6.jpg" }
@@ -600,7 +630,7 @@ window.db = {
             <div>
                 <strong style="color: #111; display: block; margin-bottom: 10px; font-size: 0.95rem;">📐 預設規格</strong>
                 <ul style="list-style: none; padding-left: 0; margin: 0; line-height: 1.7; color: #444;">
-                    <li style="margin-bottom: 4px;">◆ <b>棍身：</b>15mm * 13mm</li>
+                    <li style="margin-bottom: 4px;">◆ <b>棍身：</b>13mm * 11mm / 15mm * 13mm</li>
                     <li style="margin-bottom: 4px;">◆ <b>火頭：</b>3D列印 TPU印製；直徑5cm，長5cm</li>
                     <li style="margin-bottom: 4px;">◆ <b>握把布：</b>一般標準防滑款 ※加厚+12g、熱縮套+50g</li>
                     <li style="margin-bottom: 4px;">◆ <b>棍頭重量：</b>約70g</li>
