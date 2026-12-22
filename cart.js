@@ -695,7 +695,11 @@ window.db = {
                 </ul>
             </div>
         `,
-        sub: { "練習Poi-接觸版 (90mm)": { price: 950, ship: 'small', img: "" } },
+        sub: {
+            "練習Poi-接觸版 (80mm)": { price: 900, ship: 'small', img: "" },
+            "練習Poi-接觸版 (90mm)": { price: 950, ship: 'small', img: "" },
+            "練習Poi-接觸版 (80mm)": { price: 1000, ship: 'small', img: "" }
+        },
         specs: {
             "配色方式": { 
                 "上下同色":{plus:0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-dayprop-color-aa.jpg" },
