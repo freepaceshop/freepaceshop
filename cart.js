@@ -135,7 +135,7 @@ window.db = {
             "火短棍-10cm圓柱火頭": { price: 1250, ship: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-staff-short-roll10.jpg" }
         },
         specs: {
-            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加厚一層": { plus: 200, img: "" }, "減少一層": { plus: -200, img: "" } },
+            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加厚一層": { plus: 100, img: "" }, "減少一層": { plus: -100, img: "" } },
             "棍身種類": { "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "握把規格": { "標準款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-normal.jpg" }, "加厚款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-thick.jpg" } },
             "總長度": { "80cm":{plus:0}, "85cm":{plus:0}, "90cm":{plus:0}, "95cm":{plus:0}, "100cm":{plus:0} },
@@ -182,7 +182,7 @@ window.db = {
             "火短棍-7cm細Twista": { price: 1000, ship: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-staff-short-twistathin7.jpg" }
         },
         specs: {
-            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加長1cm": { plus: 200, img: "" }, "減少1cm": { plus: -200, img: "" } },
+            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加長1cm": { plus: 100, img: "" }, "減少1cm": { plus: -100, img: "" } },
             "棍身種類": { "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "握把規格": { "標準款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-normal.jpg" }, "加厚款": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-grip-thick.jpg" } },
             "總長度": { "80cm":{plus:0}, "85cm":{plus:0}, "90cm":{plus:0}, "95cm":{plus:0}, "100cm":{plus:0} },
@@ -230,7 +230,7 @@ window.db = {
             "火漂浮棍-6cm標準Twista": { price: 1150, ship: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-staff-short-twistanormal6.jpg" }
         },
         specs: {
-            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加厚一層/加長1cm": { plus: 200, img: "" }, "減少一層/減少1cm": { plus: -200, img: "" } },
+            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加厚一層/加長1cm": { plus: 100, img: "" }, "減少一層/減少1cm": { plus: -100, img: "" } },
             "棍身種類": { "一體式-寬棍身(15mm)": { plus: 0, ship_override: 'medium', img: "" }, "一體式-細棍身(13mm)": { plus: 0, ship_override: 'medium', img: "" }, "組合式": { plus: 150, ship_override: 'medium', img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-staff-contact-collapsible-short-screw.jpg" } },
             "握把規格": { "標準款": { plus: 0, img: "" }, "加厚款": { plus: 0, img: "" } },
             "控制繩規格": { "短繩-繩圈": { plus: 0, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-leviwand-shortring.jpg" }, "短繩-握把": { plus: 200, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-leviwand-shortknob.jpg" },"長繩": { plus: 100, img: "https://raw.githubusercontent.com/freepaceshop/freepaceshop/refs/heads/main/images/option-fire-leviwand-long.jpg" } },
@@ -266,7 +266,7 @@ window.db = {
         `,
         sub: { "火手裡劍-6cm標準Twista": { price: 1500, ship: 'medium', img: "" } },
         specs: {
-            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加長1cm": { plus: 200, img: "" }, "減少1cm": { plus: -200, img: "" } },
+            "火頭加大": { "不需加大": { plus: 0, img: "" }, "加長1cm": { plus: 100, img: "" }, "減少1cm": { plus: -100, img: "" } },
             "握把規格": { "標準款": { plus: 0, img: "" }, "加厚款": { plus: 0, img: "" } },
             "總長度": { "80cm":{plus:0}, "85cm":{plus:0}, "90cm":{plus:0}, "95cm":{plus:0}, "100cm":{plus:0} }
         }
